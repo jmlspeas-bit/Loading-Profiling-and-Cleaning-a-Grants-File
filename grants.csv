@@ -1,0 +1,51 @@
+grant_id,program_area,region,fiscal_year,amount_awarded,amount_disbursed,num_beneficiaries,status,implementing_org
+G001,Primary Care,Northeast,2022,4800000,4612000,18500,Closed,Northeast Health Partners
+G002,Mental Health,Southeast,2022,3200000,3080000,9400,Closed,Southern Wellness Alliance
+G003,Maternal Health,Midwest,2022,2750000,2640000,6800,Closed,Heartland Care Systems
+G004,Preventive Services,Southwest,2022,1900000,1823000,14200,Closed,Southwest Community Health
+G005,Substance Use,Northwest,2022,5100000,4950000,7300,Closed,Pacific Recovery Network
+G006,Primary Care,Mid-Atlantic,2022,6200000,5980000,24100,Closed,Capital Health Group
+G007,Mental Health,Plains,2022,1450000,1390000,4200,Closed,Prairie Behavioral Health
+G008,Maternal Health,Mountain,2022,2100000,2020000,5100,Closed,Alpine Maternal Care
+G009,Preventive Services,Northeast,2022,3400000,3270000,22000,Closed,Northeast Health Partners
+G010,Substance Use,Southeast,2022,2600000,2490000,5800,Closed,Southern Wellness Alliance
+G011,Primary Care,Midwest,2022,5500000,5280000,21300,Closed,Heartland Care Systems
+G012,Mental Health,Southwest,2022,1800000,1730000,5500,Closed,Southwest Community Health
+G013,Maternal Health,Northwest,2022,3300000,3190000,8200,Closed,Pacific Recovery Network
+G014,Preventive Services,Mid-Atlantic,2022,4100000,3960000,28500,Closed,Capital Health Group
+G015,Substance Use,Plains,2022,1250000,1200000,3100,Closed,Prairie Behavioral Health
+G016,Primary Care,Northeast,2023,5200000,5010000,19800,Closed,Northeast Health Partners
+G017,Mental Health,Southeast,2023,3500000,3370000,10200,Closed,Southern Wellness Alliance
+G018,Maternal Health,Midwest,2023,2950000,2840000,7300,Closed,Heartland Care Systems
+G019,Preventive Services,Southwest,2023,2100000,2020000,15600,Closed,Southwest Community Health
+G020,Substance Use,Northwest,2023,5400000,5200000,7800,Closed,Pacific Recovery Network
+G021,Primary Care,Mid-Atlantic,2023,6600000,6350000,25400,Closed,Capital Health Group
+G022,Mental Health,Plains,2023,1600000,1540000,4700,Closed,Prairie Behavioral Health
+G023,Maternal Health,Mountain,2023,2400000,2310000,5900,Closed,Alpine Maternal Care
+G024,Preventive Services,Northeast,2023,3700000,3560000,23800,Closed,Northeast Health Partners
+G025,Substance Use,Southeast,2023,2900000,2790000,6400,Closed,Southern Wellness Alliance
+G026,Primary Care,Midwest,2023,5900000,5670000,22700,Closed,Heartland Care Systems
+G027,Mental Health,Southwest,2023,2000000,1920000,6100,Closed,Southwest Community Health
+G028,Maternal Health,Northwest,2023,3600000,3460000,8900,Closed,Pacific Recovery Network
+G029,Preventive Services,Mid-Atlantic,2023,4400000,4230000,30200,Closed,Capital Health Group
+G030,Substance Use,Plains,2023,1400000,1350000,3500,Closed,Prairie Behavioral Health
+G031,Primary Care,Northeast,2024,5600000,,21000,Active,Northeast Health Partners
+G032,Mental Health,Southeast,2024,3800000,,11100,Active,Southern Wellness Alliance
+G033,Maternal Health,Midwest,2024,3200000,1920000,7900,Active,Heartland Care Systems
+G034,Preventive Services,Southwest,2024,2300000,1380000,17100,Active,Southwest Community Health
+G035,Substance Use,Northwest,2024,5700000,,8400,Active,Pacific Recovery Network
+G036,Primary Care,Mid-Atlantic,2024,7100000,4260000,26800,Active,Capital Health Group
+G037,Mental Health,Plains,2024,1750000,,5200,Active,Prairie Behavioral Health
+G038,Maternal Health,Mountain,2024,2600000,1560000,6500,Active,Alpine Maternal Care
+G039,Preventive Services,Northeast,2024,4000000,2400000,25100,Active,Northeast Health Partners
+G040,Substance Use,Southeast,2024,3100000,,7000,Active,Southern Wellness Alliance
+G041,Primary Care,Midwest,2024,6300000,,24000,Under Review,Heartland Care Systems
+G042,Mental Health,Southwest,2024,2200000,,6800,Under Review,Southwest Community Health
+G043,Maternal Health,Northwest,2024,3900000,,9600,Under Review,Pacific Recovery Network
+G044,Preventive Services,Mid-Atlantic,2024,4700000,,31800,Under Review,Capital Health Group
+G045,Substance Use,Plains,2024,1550000,,3900,Under Review,Prairie Behavioral Health
+G046,Primary Care,Mountain,2024,2800000,1680000,11200,Active,Alpine Maternal Care
+G047,Mental Health,Northeast,2024,2900000,,8300,Active,Northeast Health Partners
+G048,Maternal Health,Southeast,2024,1950000,1170000,4800,Active,Southern Wellness Alliance
+G049,Preventive Services,Midwest,2024,3500000,,19400,Active,Heartland Care Systems
+G050,Substance Use,Mid-Atlantic,2024,4200000,2520000,9100,Active,Capital Health Group
